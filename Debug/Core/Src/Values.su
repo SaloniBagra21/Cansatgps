@@ -1,0 +1,12 @@
+../Core/Src/Values.c:12:6:getTime	16	static
+../Core/Src/Values.c:22:6:getLocation	16	static
+../Core/Src/Values.c:33:6:getIndicator	16	static
+../Core/Src/Values.c:44:6:getFixQuality	16	static
+../Core/Src/Values.c:51:6:getNoOfSatellites	16	static
+../Core/Src/Values.c:58:6:getHDOP	16	static
+../Core/Src/Values.c:65:6:getAltitude	16	static
+../Core/Src/Values.c:72:6:getAltitudeUnit	16	static
+../Core/Src/Values.c:79:6:getGeoidSeparation	16	static
+../Core/Src/Values.c:86:6:getGeoidUnit	16	static
+../Core/Src/Values.c:93:6:getDGPSAge	16	static
+../Core/Src/Values.c:100:6:getDGPSStationID	40	static
