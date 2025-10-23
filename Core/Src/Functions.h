@@ -27,16 +27,16 @@ extern char altitude[3];
 extern char time[10];       // HHMMSS
 extern char NOS[2];        // Number of satellites
 
-extern char Checksum[3];
-extern char NSIndicator[1];
-extern char EWIndicator[1];
-extern char FixQuality[1];
-extern char AltUnit[1];
-extern char HDOP[3];
-extern char GeoidSeparation[4];
-extern char DGPSAge[4];
-extern char DGPSStationID[4];
-extern char GeoidUnit[1];
+//extern char Checksum[3];
+//extern char NSIndicator[1];
+//extern char EWIndicator[1];
+//extern char FixQuality[1];
+//extern char AltUnit[1];
+//extern char HDOP[3];
+//extern char GeoidSeparation[4];
+//extern char DGPSAge[4];
+//extern char DGPSStationID[4];
+//extern char GeoidUnit[1];
 
 void Readgps();
 void splitsentence();

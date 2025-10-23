@@ -88,12 +88,12 @@ static void MX_UART7_Init(void);
 	//	char course[6];
 	char time[10];
 	char NOS[2];
-	char Checksum[3], NSIndicator[1], EWIndicator[1], FixQuality[1], AltUnit[1];
-	char HDOP[3], GeoidSeparation[4], DGPSAge[4], DGPSStationID[4];
-	char GeoidUnit[1];
+//	char Checksum[3], NSIndicator[1], EWIndicator[1], FixQuality[1], AltUnit[1];
+//	char HDOP[3], GeoidSeparation[4], DGPSAge[4], DGPSStationID[4];
+//	char GeoidUnit[1];
 
 	char memory[100];
-	char result[100];
+//	char result[100];
 	HAL_StatusTypeDef status;
 	//	char Status[3], MagVarDirection[3],MagneticVariation[10], Date[10];
 

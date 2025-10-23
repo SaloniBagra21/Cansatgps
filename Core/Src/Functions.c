@@ -46,22 +46,22 @@ void splitsentence(){
 
 	          // copying all the fieldsdsds
 	          if (i > 1)  strcpy(time, fields[1]);
-	          if (i > 2)  strcpy(latitude, fields[2]);
-	          if (i > 3)  strcpy(NSIndicator, fields[3]);
-	          if (i > 4)  strcpy(longitude, fields[4]);
-	          if (i > 5)  strcpy(EWIndicator, fields[5]);
-	          if (i > 6)  strcpy(FixQuality, fields[6]);
-	          if (i > 7)  strcpy(NOS, fields[7]);
-	          if (i > 8)  strcpy(HDOP, fields[8]);
 	          if (i > 9)  strcpy(altitude, fields[9]);
-	          if (i > 10) strcpy(AltUnit, fields[10]);
-	          if (i > 11) strcpy(GeoidSeparation, fields[11]);
-	          if (i > 12) strcpy(GeoidUnit, fields[12]);
-	          if (i > 13) strcpy(DGPSAge, fields[13]);
-	          if (i > 14) strcpy(DGPSStationID, fields[14]);
+	          if (i > 2)  strcpy(latitude, fields[2]);
+	          if (i > 4)  strcpy(longitude, fields[4]);
+	          if (i > 7)  strcpy(NOS, fields[7]);
+//	          if (i > 3)  strcpy(NSIndicator, fields[3]);
+//	          if (i > 5)  strcpy(EWIndicator, fields[5]);
+//	          if (i > 6)  strcpy(FixQuality, fields[6]);
+//	          if (i > 8)  strcpy(HDOP, fields[8]);
+//	          if (i > 10) strcpy(AltUnit, fields[10]);
+//	          if (i > 11) strcpy(GeoidSeparation, fields[11]);
+//	          if (i > 12) strcpy(GeoidUnit, fields[12]);
+//	          if (i > 13) strcpy(DGPSAge, fields[13]);
+//	          if (i > 14) strcpy(DGPSStationID, fields[14]);
 
-	          char *checksumPtr = strchr(fields[i-1], '*');
-	          if (checksumPtr) strcpy(Checksum, checksumPtr + 1);
+//	          char *checksumPtr = strchr(fields[i-1], '*');
+//	          if (checksumPtr) strcpy(Checksum, checksumPtr + 1);
 	      }
 
 }
